@@ -33,7 +33,7 @@ This scholarship is animated by a single overarching intent: **to promote the hu
 
 **A Curated Bibliography**
 
-This organization maintains a large and growing collection of **public library references and repositories** that Gary Gerber has evaluated and finds aligned with these academic and humane values — music technology, open audio standards, scientific computing, Rust/WASM tooling, AI research, and human-centered software design. Consider it an honest intellectual map of the landscape under study.
+This organization maintains a large and growing collection of **public library references and repositories** that Gary Gerber has evaluated and finds aligned with these academic and humane values — music technology, open audio standards, scientific computing, C++Enscripten/WASM tooling, AI research, and human-centered software design. Consider it an honest intellectual map of the landscape under study.
 
 ***
 
